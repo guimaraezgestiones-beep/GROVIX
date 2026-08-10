@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GROVIX — Snowboard, Streetwear & Community</title>
+
+<meta name="description" content="GROVIX — Snowboard, streetwear y comunidad. Born in the streets. Built for the mountains.">
+<meta name="keywords" content="GROVIX, snowboard, snowwear, streetwear, snowboard clothing, riders">
+<meta name="author" content="GROVIX">
+
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #0b0b0b;
+color: #ffffff;
+line-height: 1.5;
+}
+
+nav {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 22px 5%;
+background: rgba(11,11,11,0.85);
+backdrop-filter: blur(10px);
+}
+
+.logo {
+font-size: 28px;
+font-weight: 900;
+letter-spacing: 5px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 28px;
+font-size: 13px;
+text-transform: uppercase;
+letter-spacing: 2px;
+}
+
+.hero {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 120px 20px 80px;
+background:
+linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.8)),
+radial-gradient(circle at center, #444 0%, #111 55%, #050505 100%);
+}
+
+.hero h1 {
+font-size: clamp(70px, 16vw, 180px);
+line-height: .85;
+letter-spacing: 8px;
+font-weight: 900;
+}
+
+.hero p {
+margin-top: 30px;
+font-size: 16px;
+text-transform: uppercase;
+letter-spacing: 5px;
+color: #d5d5d5;
+}
+
+.buttons {
+margin-top: 40px;
+}
+
+.btn {
+display: inline-block;
+padding: 15px 28px;
+margin: 5px;
+border: 1px solid white;
+color: white;
+text-decoration: none;
+text-transform: uppercase;
+letter-spacing: 2px;
+font-size: 12px;
+transition: .3s;
+}
+
+.btn:hover {
+background: white;
+color: black;
+}
+
+section {
+padding: 110px 8%;
+}
+
+.section-title {
+font-size: clamp(40px, 7vw, 80px);
+text-transform: uppercase;
+line-height: .95;
+margin-bottom: 35px;
+}
+
+.intro {
+max-width: 850px;
+font-size: 22px;
+color: #cfcfcf;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin-top: 50px;
+}
+
+.card {
+min-height: 300px;
+padding: 35px;
+border: 1px solid #292929;
+background: #111;
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+transition: .3s;
+}
+
+.card:hover {
+transform: translateY(-6px);
+border-color: #777;
+}
+
+.card h3 {
+font-size: 30px;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+
+.card p {
+color: #aaa;
+}
+
+.manifesto {
+text-align: center;
+background: #f2f2f2;
+color: #080808;
+}
+
+.manifesto h2 {
+font-size: clamp(45px, 8vw, 100px);
+line-height: .9;
+text-transform: uppercase;
+}
+
+.manifesto p {
+max-width: 700px;
+margin: 35px auto 0;
+font-size: 19px;
+}
+
+.coming {
+text-align: center;
+}
+
+.coming h2 {
+font-size: clamp(55px, 10vw, 120px);
+line-height: .85;
+}
+
+.coming p {
+max-width: 600px;
+margin: 30px auto;
+color: #aaa;
+}
+
+.email {
+display: flex;
+max-width: 550px;
+margin: 30px auto 0;
+}
+
+.email input {
+flex: 1;
+padding: 17px;
+border: 1px solid #444;
+background: #111;
+color: white;
+}
+
+.email button {
+padding: 17px 25px;
+border: none;
+background: white;
+color: black;
+font-weight: bold;
+cursor: pointer;
+}
+
+footer {
+padding: 50px 8%;
+border-top: 1px solid #222;
+display: flex;
+justify-content: space-between;
+color: #777;
+font-size: 12px;
+text-transform: uppercase;
+letter-spacing: 2px;
+}
+
+@media (max-width: 700px) {
+nav a {
+display: none;
+}
+
+.grid {
+grid-template-columns: 1fr;
+}
+
+.email {
+flex-direction: column;
+}
+
+.email button {
+margin-top: 8px;
+}
+
+footer {
+flex-direction: column;
+gap: 15px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">GROVIX</div>
+<div>
+<a href="#about">About</a>
+<a href="#world">World</a>
+<a href="#coming">Collection</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>GROVIX</h1>
+
+<p>Born in the streets. Built for the mountains.</p>
+
+<div class="buttons">
+<a class="btn" href="#coming">Coming Winter</a>
+<a class="btn" href="#join">Join GROVIX</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">We don't follow<br>the trend.</h2>
+
+<p class="intro">
+GROVIX nace para quienes viven el snowboard como algo más que un deporte.
+Una marca construida alrededor de la montaña, la calle, la creatividad
+y las personas que forman parte de esta cultura.
+</p>
+</section>
+
+<section id="world">
+<h2 class="section-title">The GROVIX<br>World.</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Snowwear</h3>
+<p>Diseñado para moverse. Preparado para la montaña.</p>
+</div>
+
+<div class="card">
+<h3>Streetwear</h3>
+<p>La montaña no termina cuando termina la nieve.</p>
+</div>
+
+<div class="card">
+<h3>Community</h3>
+<p>Riders. Creators. Friends. Una comunidad que crece junta.</p>
+</div>
+
+</div>
+</section>
+
+<section class="manifesto">
+
+<h2>No patrocinamos números.<br>Apostamos por personas.</h2>
+
+<p>
+GROVIX quiere descubrir talento, crear oportunidades y construir
+una comunidad donde riders y creadores puedan crecer juntos.
+</p>
+
+</section>
+
+<section class="coming" id="coming">
+
+<h2>COMING<br>WINTER</h2>
+
+<p>
+Nuestra primera colección está en construcción.
+Estamos creando algo diferente.
+Sé de los primeros en descubrir GROVIX.
+</p>
+
+<div class="email">
+<input type="email" placeholder="Tu email">
+<button>JOIN GROVIX</button>
+</div>
+
+</section>
+
+<section id="join">
+
+<h2 class="section-title">Be part<br>of it.</h2>
+
+<p class="intro">
+Buscamos riders, fotógrafos, videógrafos, diseñadores,
+creadores y personas que quieran formar parte del proyecto
+desde el principio.
+</p>
+
+<div class="buttons">
+<a class="btn" href="mailto:grovix.contact@gmail.com">
+Contact GROVIX
+</a>
+</div>
+
+</section>
+
+<footer>
+<div>GROVIX © 2026</div>
+<div>Snowboard · Streetwear · Community</div>
+</footer>
+
+</body>
+</html>
