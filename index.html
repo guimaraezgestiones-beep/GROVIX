@@ -42,10 +42,10 @@ background: rgba(11,11,11,0.85);
 backdrop-filter: blur(10px);
 }
 
-.logo {
-font-size: 28px;
-font-weight: 900;
-letter-spacing: 5px;
+.logo img {
+width: 105px;
+height: auto;
+display: block;
 }
 
 nav a {
@@ -69,11 +69,11 @@ linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.8)),
 radial-gradient(circle at center, #444 0%, #111 55%, #050505 100%);
 }
 
-.hero h1 {
-font-size: clamp(70px, 16vw, 180px);
-line-height: .85;
-letter-spacing: 8px;
-font-weight: 900;
+.hero-logo {
+width: min(75vw, 650px);
+height: auto;
+display: block;
+margin: 0 auto;
 }
 
 .hero p {
@@ -224,6 +224,7 @@ letter-spacing: 2px;
 }
 
 @media (max-width: 700px) {
+
 nav a {
 display: none;
 }
@@ -244,6 +245,10 @@ footer {
 flex-direction: column;
 gap: 15px;
 }
+
+.hero-logo {
+width: 85vw;
+}
 }
 </style>
 </head>
@@ -251,7 +256,10 @@ gap: 15px;
 <body>
 
 <nav>
-<div class="logo">GROVIX</div>
+<div class="logo">
+<img src="logo.png" alt="GROVIX">
+</div>
+
 <div>
 <a href="#about">About</a>
 <a href="#world">World</a>
@@ -261,7 +269,8 @@ gap: 15px;
 
 <section class="hero">
 <div>
-<h1>GROVIX</h1>
+
+<img class="hero-logo" src="logo.png" alt="GROVIX">
 
 <p>Born in the streets. Built for the mountains.</p>
 
@@ -269,45 +278,68 @@ gap: 15px;
 <a class="btn" href="#coming">Coming Winter</a>
 <a class="btn" href="#join">Join GROVIX</a>
 </div>
+
 </div>
 </section>
 
 <section id="about">
-<h2 class="section-title">We don't follow<br>the trend.</h2>
+
+<h2 class="section-title">
+We don't follow<br>
+the trend.
+</h2>
 
 <p class="intro">
 GROVIX nace para quienes viven el snowboard como algo más que un deporte.
 Una marca construida alrededor de la montaña, la calle, la creatividad
 y las personas que forman parte de esta cultura.
 </p>
+
 </section>
 
 <section id="world">
-<h2 class="section-title">The GROVIX<br>World.</h2>
+
+<h2 class="section-title">
+The GROVIX<br>
+World.
+</h2>
 
 <div class="grid">
 
 <div class="card">
 <h3>Snowwear</h3>
-<p>Diseñado para moverse. Preparado para la montaña.</p>
+<p>
+Diseñado para moverse.
+Preparado para la montaña.
+</p>
 </div>
 
 <div class="card">
 <h3>Streetwear</h3>
-<p>La montaña no termina cuando termina la nieve.</p>
+<p>
+La montaña no termina
+cuando termina la nieve.
+</p>
 </div>
 
 <div class="card">
 <h3>Community</h3>
-<p>Riders. Creators. Friends. Una comunidad que crece junta.</p>
+<p>
+Riders. Creators. Friends.
+Una comunidad que crece junta.
+</p>
 </div>
 
 </div>
+
 </section>
 
 <section class="manifesto">
 
-<h2>No patrocinamos números.<br>Apostamos por personas.</h2>
+<h2>
+No patrocinamos números.<br>
+Apostamos por personas.
+</h2>
 
 <p>
 GROVIX quiere descubrir talento, crear oportunidades y construir
@@ -318,7 +350,10 @@ una comunidad donde riders y creadores puedan crecer juntos.
 
 <section class="coming" id="coming">
 
-<h2>COMING<br>WINTER</h2>
+<h2>
+COMING<br>
+WINTER
+</h2>
 
 <p>
 Nuestra primera colección está en construcción.
@@ -335,7 +370,10 @@ Sé de los primeros en descubrir GROVIX.
 
 <section id="join">
 
-<h2 class="section-title">Be part<br>of it.</h2>
+<h2 class="section-title">
+Be part<br>
+of it.
+</h2>
 
 <p class="intro">
 Buscamos riders, fotógrafos, videógrafos, diseñadores,
@@ -344,16 +382,25 @@ desde el principio.
 </p>
 
 <div class="buttons">
+
 <a class="btn" href="mailto:grovix.contact@gmail.com">
 Contact GROVIX
 </a>
+
 </div>
 
 </section>
 
 <footer>
-<div>GROVIX © 2026</div>
-<div>Snowboard · Streetwear · Community</div>
+
+<div>
+GROVIX © 2026
+</div>
+
+<div>
+Snowboard · Streetwear · Community
+</div>
+
 </footer>
 
 </body>
