@@ -23,7 +23,7 @@ scroll-behavior: smooth;
 
 body {
 font-family: Arial, Helvetica, sans-serif;
-background: #0b0b0b;
+background: #080808;
 color: #ffffff;
 line-height: 1.5;
 }
@@ -38,14 +38,14 @@ display: flex;
 justify-content: space-between;
 align-items: center;
 padding: 22px 5%;
-background: rgba(11,11,11,0.85);
+background: rgba(8,8,8,0.88);
 backdrop-filter: blur(10px);
 }
 
-.logo img {
-width: 105px;
-height: auto;
+.nav-logo {
 display: block;
+width: 125px;
+height: auto;
 }
 
 nav a {
@@ -57,6 +57,10 @@ text-transform: uppercase;
 letter-spacing: 2px;
 }
 
+nav a:hover {
+opacity: .6;
+}
+
 .hero {
 min-height: 100vh;
 display: flex;
@@ -65,19 +69,25 @@ justify-content: center;
 text-align: center;
 padding: 120px 20px 80px;
 background:
-linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.8)),
-radial-gradient(circle at center, #444 0%, #111 55%, #050505 100%);
+linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.82)),
+radial-gradient(circle at center, #3a3a3a 0%, #111 50%, #050505 100%);
+}
+
+.hero-content {
+width: 100%;
+max-width: 1100px;
 }
 
 .hero-logo {
-width: min(75vw, 650px);
-height: auto;
+width: min(78vw, 850px);
+max-height: 330px;
+object-fit: contain;
 display: block;
 margin: 0 auto;
 }
 
 .hero p {
-margin-top: 30px;
+margin-top: 35px;
 font-size: 16px;
 text-transform: uppercase;
 letter-spacing: 5px;
@@ -121,6 +131,32 @@ margin-bottom: 35px;
 max-width: 850px;
 font-size: 22px;
 color: #cfcfcf;
+}
+
+/* COMMUNITY */
+
+.community {
+padding-top: 40px;
+}
+
+.community-photo {
+width: 100%;
+min-height: 600px;
+margin-top: 50px;
+background:
+linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1544191696-15693072c9f7?auto=format&fit=crop&w=2000&q=85")
+center/cover no-repeat;
+display: flex;
+align-items: flex-end;
+padding: 50px;
+}
+
+.community-photo h3 {
+font-size: clamp(40px, 7vw, 90px);
+line-height: .9;
+text-transform: uppercase;
+max-width: 800px;
 }
 
 .grid {
@@ -229,8 +265,26 @@ nav a {
 display: none;
 }
 
+.nav-logo {
+width: 100px;
+}
+
+.hero-logo {
+width: 85vw;
+}
+
+.hero p {
+font-size: 12px;
+letter-spacing: 3px;
+}
+
 .grid {
 grid-template-columns: 1fr;
+}
+
+.community-photo {
+min-height: 450px;
+padding: 30px;
 }
 
 .email {
@@ -245,20 +299,20 @@ footer {
 flex-direction: column;
 gap: 15px;
 }
-
-.hero-logo {
-width: 85vw;
-}
 }
 </style>
 </head>
 
 <body>
 
+<!-- NAV -->
+
 <nav>
-<div class="logo">
-<img src="logo.png" alt="GROVIX">
-</div>
+<img
+class="nav-logo"
+src="fondo trasparente grovix blanco.png"
+alt="GROVIX"
+>
 
 <div>
 <a href="#about">About</a>
@@ -267,10 +321,18 @@ width: 85vw;
 </div>
 </nav>
 
-<section class="hero">
-<div>
 
-<img class="hero-logo" src="logo.png" alt="GROVIX">
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img
+class="hero-logo"
+src="fondo trasparente grovix blanco.png"
+alt="GROVIX"
+>
 
 <p>Born in the streets. Built for the mountains.</p>
 
@@ -280,7 +342,11 @@ width: 85vw;
 </div>
 
 </div>
+
 </section>
+
+
+<!-- ABOUT -->
 
 <section id="about">
 
@@ -297,6 +363,36 @@ y las personas que forman parte de esta cultura.
 
 </section>
 
+
+<!-- COMMUNITY -->
+
+<section class="community">
+
+<h2 class="section-title">
+This is<br>
+GROVIX.
+</h2>
+
+<p class="intro">
+No somos solamente riders. Somos gente que comparte la montaña,
+la calle, la música, los viajes y las ganas de hacer cosas juntos.
+</p>
+
+<div class="community-photo">
+
+<h3>
+More than<br>
+a sport.<br>
+A community.
+</h3>
+
+</div>
+
+</section>
+
+
+<!-- WORLD -->
+
 <section id="world">
 
 <h2 class="section-title">
@@ -307,32 +403,46 @@ World.
 <div class="grid">
 
 <div class="card">
+
 <h3>Snowwear</h3>
+
 <p>
 Diseñado para moverse.
 Preparado para la montaña.
 </p>
+
 </div>
 
+
 <div class="card">
+
 <h3>Streetwear</h3>
+
 <p>
 La montaña no termina
 cuando termina la nieve.
 </p>
+
 </div>
 
+
 <div class="card">
+
 <h3>Community</h3>
+
 <p>
 Riders. Creators. Friends.
 Una comunidad que crece junta.
 </p>
+
 </div>
 
 </div>
 
 </section>
+
+
+<!-- MANIFESTO -->
 
 <section class="manifesto">
 
@@ -348,6 +458,9 @@ una comunidad donde riders y creadores puedan crecer juntos.
 
 </section>
 
+
+<!-- COLLECTION -->
+
 <section class="coming" id="coming">
 
 <h2>
@@ -362,11 +475,22 @@ Sé de los primeros en descubrir GROVIX.
 </p>
 
 <div class="email">
-<input type="email" placeholder="Tu email">
-<button>JOIN GROVIX</button>
+
+<input
+type="email"
+placeholder="Tu email"
+>
+
+<button>
+JOIN GROVIX
+</button>
+
 </div>
 
 </section>
+
+
+<!-- JOIN -->
 
 <section id="join">
 
@@ -383,13 +507,19 @@ desde el principio.
 
 <div class="buttons">
 
-<a class="btn" href="mailto:grovix.contact@gmail.com">
+<a
+class="btn"
+href="mailto:grovix.contact@gmail.com"
+>
 Contact GROVIX
 </a>
 
 </div>
 
 </section>
+
+
+<!-- FOOTER -->
 
 <footer>
 
